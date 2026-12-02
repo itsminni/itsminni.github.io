@@ -101,7 +101,7 @@ export const content: Record<Language, Content> = {
     skills: [
       {
         label: "Linguaggi",
-        value: "Python, Swift, Java, C++, MATLAB, SQL, TypeScript",
+        value: "Python, Swift, Java, C++, MATLAB, SQL",
       },
       {
         label: "ML & dati",
@@ -109,7 +109,7 @@ export const content: Record<Language, Content> = {
           "PyTorch, PyTorch Lightning, pandas, scikit-learn, matplotlib, TensorBoard",
       },
       { label: "Framework e piattaforme", value: "SwiftUI, ARKit, Appwrite" },
-      { label: "Strumenti", value: "Git, Linux, Docker, CI/CD" },
+      { label: "Strumenti", value: "Git, Linux, CI/CD" },
       {
         label: "Lingue",
         value: "Italiano: madrelingua · Inglese: Cambridge C1 Advanced",
@@ -130,10 +130,6 @@ export const content: Record<Language, Content> = {
         place: "SORINT",
         description:
           "Percorso di due settimane per 18 partecipanti selezionati, su infrastrutture IT, cloud, cybersecurity, protezione dei dati, AI e DevOps.",
-        link: {
-          label: "Scopri SORINT4School",
-          href: "https://www.sorint.com/en/our-culture/sorint4school/",
-        },
       },
       {
         date: "2025 — 2026",
@@ -169,7 +165,25 @@ export const content: Record<Language, Content> = {
     // Selected activities in reverse chronology.
     activities: [
       {
-        date: "2026",
+        date: "Ottobre 2026 — oggi",
+        title: "Next Leaders by Forbes Italia",
+        context: "Redazione NEST",
+        description:
+          "Autore di articoli su tecnologia, innovazione e impatto sociale.",
+        link: {
+          label: "Profilo autore",
+          href: "https://nextleaders.forbes.it/autori/gabriele-mininni",
+        },
+      },
+      {
+        date: "Settembre 2026 — oggi",
+        title: "Tech@NEST",
+        context: "Direttivo del club STEM · NEST College, Trento",
+        description:
+          "Organizzazione di seminari e incontri con ricercatori e professionisti per la divulgazione scientifica e tecnologica.",
+      },
+      {
+        date: "Novembre 2026",
         title: "Festival Informatici Senza Frontiere",
         context: "Festival · Rovereto",
         description:
@@ -329,7 +343,7 @@ export const content: Record<Language, Content> = {
     skills: [
       {
         label: "Programming",
-        value: "Python, Swift, Java, C++, MATLAB, SQL, TypeScript",
+        value: "Python, Swift, Java, C++, MATLAB, SQL",
       },
       {
         label: "ML & data",
@@ -337,7 +351,7 @@ export const content: Record<Language, Content> = {
           "PyTorch, PyTorch Lightning, pandas, scikit-learn, matplotlib, TensorBoard",
       },
       { label: "Frameworks & platforms", value: "SwiftUI, ARKit, Appwrite" },
-      { label: "Tools", value: "Git, Linux, Docker, CI/CD" },
+      { label: "Tools", value: "Git, Linux, CI/CD" },
       {
         label: "Spoken languages",
         value: "Italian: native · English: Cambridge C1 Advanced",
@@ -357,10 +371,6 @@ export const content: Record<Language, Content> = {
         place: "SORINT",
         description:
           "Selected as one of 18 participants in a two-week programme on IT infrastructure, cloud, cybersecurity, data protection, AI and DevOps.",
-        link: {
-          label: "Learn about SORINT4School",
-          href: "https://www.sorint.com/en/our-culture/sorint4school/",
-        },
       },
       {
         date: "2025 — 2026",
@@ -396,7 +406,25 @@ export const content: Record<Language, Content> = {
     // Selected activities in reverse chronology.
     activities: [
       {
-        date: "2026",
+        date: "October 2026 — Present",
+        title: "Next Leaders by Forbes Italia",
+        context: "NEST editorial team",
+        description:
+          "Author of articles on technology, innovation and their impact on society.",
+        link: {
+          label: "Author profile",
+          href: "https://nextleaders.forbes.it/autori/gabriele-mininni",
+        },
+      },
+      {
+        date: "September 2026 — Present",
+        title: "Tech@NEST",
+        context: "STEM club board · NEST College, Trento",
+        description:
+          "Organisation of science and technology seminars and talks with researchers and industry professionals.",
+      },
+      {
+        date: "November 2026",
         title: "Festival Informatici Senza Frontiere",
         context: "Festival · Rovereto",
         description:
