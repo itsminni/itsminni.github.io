@@ -200,6 +200,12 @@ export const content: Record<Language, Content> = {
         ],
       },
       {
+        date: "Novembre 2025",
+        title: "Olimpiadi di Intelligenza Artificiale",
+        context: "Competizione",
+        description: "Partecipazione alla gara.",
+      },
+      {
         date: "Febbraio — aprile 2025",
         title: "Green Horizon",
         context: "UniMoRe · FEM · Festival PLAY",
@@ -439,6 +445,12 @@ export const content: Record<Language, Content> = {
             href: "/documents/festival-scholarship.pdf",
           },
         ],
+      },
+      {
+        date: "November 2025",
+        title: "Artificial Intelligence Olympiad",
+        context: "Competition",
+        description: "Participated in the competition.",
       },
       {
         date: "February — April 2025",
