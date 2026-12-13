@@ -216,7 +216,6 @@ function App({ initialLanguage = "it" }: { initialLanguage?: Language }) {
 
   useEffect(() => {
     document.documentElement.lang = language;
-    document.title = "Gabriele Mininni — Portfolio";
     document
       .querySelectorAll('meta[name="description"], meta[property="og:description"]')
       .forEach((meta) => meta.setAttribute("content", c.bio));
@@ -344,7 +343,7 @@ function App({ initialLanguage = "it" }: { initialLanguage?: Language }) {
             <h1 id="hero-title">
               {c.headline[0]}
               <br />
-              <span>{c.headline[1]}</span>
+              {c.headline[1]}
             </h1>
             <div className="hero-lower">
               <div>

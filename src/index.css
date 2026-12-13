@@ -189,14 +189,12 @@ img {
   scroll-margin-top: 90px;
 }
 h1 {
+  color: var(--accent);
   font-weight: 400;
   font-size: clamp(60px, 6.8vw, 94px);
   letter-spacing: -0.06em;
   line-height: 1.06;
   margin: 46px 0 32px;
-}
-h1 > span {
-  color: var(--accent);
 }
 .hero-lower {
   display: flex;
